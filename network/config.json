@@ -1,0 +1,53 @@
+{
+  "act": "GELU",
+  "architectures": [
+    "BiRefNetV2"
+  ],
+  "auto_map": {
+    "AutoConfig": "configuration_birefnet_v2.BiRefNetV2Config",
+    "AutoModelForImageSegmentation": "modeling_birefnet_v2.BiRefNetV2"
+  },
+  "bb": "dino_v3_l",
+  "dec_blk": "BasicDecBlkDualBranch",
+  "dec_channels_inter": 64,
+  "dec_ipt": true,
+  "dec_ipt_compress": 64,
+  "dec_ipt_overlap": 0.2,
+  "dec_ipt_split": true,
+  "dtype": "float32",
+  "dual_branch_use_boundary": true,
+  "dual_branch_use_context": true,
+  "inward_ref_channels": [
+    96,
+    96,
+    96,
+    96,
+    96
+  ],
+  "ir_patch_layout": "s2d",
+  "ir_size": [
+    1024,
+    1024
+  ],
+  "lat_blk": "BasicLatBlk",
+  "model_type": "birefnet_v2",
+  "ms_supervision": true,
+  "norm": "LN",
+  "or_gradient": {
+    "feature_block": "sepconv",
+    "hidden_channels": 16,
+    "inject": true
+  },
+  "out_ref": "gradient",
+  "sgg_blk": "SemanticallyGuidedGateWindowAttn",
+  "sgg_blk_stage4": "SemanticallyGuidedGateConv",
+  "sgg_window_size": 16,
+  "size": [
+    1024,
+    1024
+  ],
+  "squeeze_block": "BasicDecBlk_x1",
+  "transformer_block": "LKABlock",
+  "transformers_version": "5.14.1",
+  "use_SGG": true
+}

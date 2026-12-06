@@ -1,0 +1,106 @@
+[
+  {
+    "path": "author/BiRefNet-V2-DIS5K/model.safetensors",
+    "url": "https://huggingface.co/ZhengPeng7/BiRefNet-V2-DIS5K/resolve/61b0cc2c042e95bf548fbaaf7f020f10b6b0ee0c/model.safetensors",
+    "size": 624812566,
+    "sha256": "abf71017d322046558ef1422880b6da4044a6f9d7cda4a623cd678df312e2c51"
+  },
+  {
+    "path": "author/BiRefNet-V2-COD/model.safetensors",
+    "url": "https://huggingface.co/ZhengPeng7/BiRefNet-V2-COD/resolve/8b6aff5e5e5769d09b7ad57f81cf9bec5d2e6a17/model.safetensors",
+    "size": 624812566,
+    "sha256": "4434861c61b2fe99fa67453c145b2f689d1e4f21b832013940e260dd9cbc0b11"
+  },
+  {
+    "path": "author/BiRefNet-V2-HRSOD/model.safetensors",
+    "url": "https://huggingface.co/ZhengPeng7/BiRefNet-V2-HRSOD/resolve/aa97d8cbeaf074ef89098914a01cce247d283d9b/model.safetensors",
+    "size": 624812566,
+    "sha256": "3cadb2655327792cb3489e613dab229921eec3f56e4ed886123405ee59294a8c"
+  },
+  {
+    "path": "author/BiRefNet-V2_lite-DIS5K/model.safetensors",
+    "url": "https://huggingface.co/ZhengPeng7/BiRefNet-V2_lite-DIS5K/resolve/12a505296edae0d6cbcb947125c4986226960708/model.safetensors",
+    "size": 70843214,
+    "sha256": "0157b3a8690cc807df3532b246b268fddd7794c6fc10b7c25b3152470dd5790c"
+  },
+  {
+    "path": "comfy/birefnet_v2_cod_bf16.safetensors",
+    "url": "https://huggingface.co/Comfy-Org/BiRefNet-v2/resolve/e24ccf50277839b93bf534a2447f33fc2d141d8e/background_removal/birefnet_v2_cod_bf16.safetensors",
+    "size": 624812706,
+    "sha256": "ed154cac39f6b67e54da65934902d79d15c414bdd056cb57e03cae8bbc256842"
+  },
+  {
+    "path": "comfy/birefnet_v2_dis5k_bf16.safetensors",
+    "url": "https://huggingface.co/Comfy-Org/BiRefNet-v2/resolve/e24ccf50277839b93bf534a2447f33fc2d141d8e/background_removal/birefnet_v2_dis5k_bf16.safetensors",
+    "size": 624812706,
+    "sha256": "173c6334faa6e6622a08fbc7ecc69187ccf797323006be9cd51aae31d85a18e1"
+  },
+  {
+    "path": "comfy/birefnet_v2_hrsod_bf16.safetensors",
+    "url": "https://huggingface.co/Comfy-Org/BiRefNet-v2/resolve/e24ccf50277839b93bf534a2447f33fc2d141d8e/background_removal/birefnet_v2_hrsod_bf16.safetensors",
+    "size": 624812706,
+    "sha256": "4381665909516655f8c9c12b0182e044f0f24824a6a2ef0ec70ce34c8c6e0ee0"
+  },
+  {
+    "path": "comfy/birefnet_v2_lite_dis5k_bf16.safetensors",
+    "url": "https://huggingface.co/Comfy-Org/BiRefNet-v2/resolve/e24ccf50277839b93bf534a2447f33fc2d141d8e/background_removal/birefnet_v2_lite_dis5k_bf16.safetensors",
+    "size": 70840762,
+    "sha256": "a48ac78f2032585406560961102e9a217d424c80649ebc737a42d5c09dbc212a"
+  },
+  {
+    "path": "release/BiRefNet-V2-COD-epoch_12.pth",
+    "url": "https://github.com/ZhengPeng7/BiRefNet-V2/releases/download/weights/BiRefNet-V2-COD-epoch_12.pth",
+    "api": "https://api.github.com/repos/ZhengPeng7/BiRefNet-V2/releases/assets/820191730",
+    "size": 624960849,
+    "sha256": "df1bd1229151df4b5d135f0eb0268286b69970c811bf65370f855ae00c775028"
+  },
+  {
+    "path": "release/BiRefNet-V2-DIS-bb_dino_v3_b-epoch_32.pth",
+    "url": "https://github.com/ZhengPeng7/BiRefNet-V2/releases/download/weights/BiRefNet-V2-DIS-bb_dino_v3_b-epoch_32.pth",
+    "api": "https://api.github.com/repos/ZhengPeng7/BiRefNet-V2/releases/assets/820193483",
+    "size": 187966573,
+    "sha256": "59d5835ab43f095a49af28a6f7fa3603b07a46ff555014db260dc7f567e5cd5a"
+  },
+  {
+    "path": "release/BiRefNet-V2-DIS-bb_dino_v3_h_plus-epoch_30.pth",
+    "url": "https://github.com/ZhengPeng7/BiRefNet-V2/releases/download/weights/BiRefNet-V2-DIS-bb_dino_v3_h_plus-epoch_30.pth",
+    "api": "https://api.github.com/repos/ZhengPeng7/BiRefNet-V2/releases/assets/820193743",
+    "size": 1701943209,
+    "sha256": "7ff5629ab167e07effa1a672e38e2d5fae6514f50be2aca24a0a151217d93e6c"
+  },
+  {
+    "path": "release/BiRefNet-V2-DIS-bb_dino_v3_s_plus-epoch_36.pth",
+    "url": "https://github.com/ZhengPeng7/BiRefNet-V2/releases/download/weights/BiRefNet-V2-DIS-bb_dino_v3_s_plus-epoch_36.pth",
+    "api": "https://api.github.com/repos/ZhengPeng7/BiRefNet-V2/releases/assets/820193385",
+    "size": 70961621,
+    "sha256": "18415a7b73bb019ea53a034100d6395df85ac3bda5bfb4893c3830db675a1100"
+  },
+  {
+    "path": "release/BiRefNet-V2-DIS-epoch_32.pth",
+    "url": "https://github.com/ZhengPeng7/BiRefNet-V2/releases/download/weights/BiRefNet-V2-DIS-epoch_32.pth",
+    "api": "https://api.github.com/repos/ZhengPeng7/BiRefNet-V2/releases/assets/820191726",
+    "size": 624960849,
+    "sha256": "bde8ef14d1ba75c37da4fdd5fde27c5bd42539936e4694d01b39a441742cbea0"
+  },
+  {
+    "path": "release/BiRefNet-V2-HRSOD_DHU-epoch_16.pth",
+    "url": "https://github.com/ZhengPeng7/BiRefNet-V2/releases/download/weights/BiRefNet-V2-HRSOD_DHU-epoch_16.pth",
+    "api": "https://api.github.com/repos/ZhengPeng7/BiRefNet-V2/releases/assets/820191731",
+    "size": 624960849,
+    "sha256": "38a90374aa444603de609617f618b7d16dc4ed2f9ef509d57a28f8118c1b6643"
+  },
+  {
+    "path": "release/BiRefNet-V2-HRSOD_DUTS-epoch_10.pth",
+    "url": "https://github.com/ZhengPeng7/BiRefNet-V2/releases/download/weights/BiRefNet-V2-HRSOD_DUTS-epoch_10.pth",
+    "api": "https://api.github.com/repos/ZhengPeng7/BiRefNet-V2/releases/assets/820191727",
+    "size": 624960849,
+    "sha256": "4f46bdb8ae9e882ba2cfbc57fd274a9e7907d8231a78477ac4b010aa8efaa84f"
+  },
+  {
+    "path": "release/BiRefNet-V2-HRSOD_HU-epoch_16.pth",
+    "url": "https://github.com/ZhengPeng7/BiRefNet-V2/releases/download/weights/BiRefNet-V2-HRSOD_HU-epoch_16.pth",
+    "api": "https://api.github.com/repos/ZhengPeng7/BiRefNet-V2/releases/assets/820191728",
+    "size": 624960849,
+    "sha256": "b5fa4bc7e76ef5f78adad99edb6abd3b69ddb8e45e593efcd02ded436b8100d5"
+  }
+]

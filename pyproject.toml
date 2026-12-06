@@ -1,0 +1,26 @@
+[project]
+name = "birefnet-v2-t8"
+version = "1.0.0"
+description = "BiRefNet V2 foreground segmentation, transparent cutouts, and mask refinement for ComfyUI."
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "timm>=1.0.23",
+    "safetensors>=0.4.2",
+    "einops",
+    "opencv-python-headless",
+    "scipy",
+    "scikit-image",
+    "requests",
+    "filelock",
+]
+
+[project.urls]
+Repository = "https://github.com/T8mars/Comfyui-Birefnet-V2-T8"
+Documentation = "https://github.com/T8mars/Comfyui-Birefnet-V2-T8#readme"
+"Model weights" = "https://huggingface.co/t8star/Birefnet-V2-Comfy"
+"Bug Tracker" = "https://github.com/T8mars/Comfyui-Birefnet-V2-T8/issues"
+
+[tool.comfy]
+PublisherId = "t8star"
+DisplayName = "BiRefNet V2 · T8"
